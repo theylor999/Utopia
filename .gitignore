@@ -1,0 +1,18 @@
+# Prevent accidental commits of model weights, checkpoints, or local scratch artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.npz
+*.npy
+*.parquet
+*.tar.gz
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
